@@ -1,11 +1,18 @@
-# Hi, I'm Atharv 👋
-
+```text
+╦  ╔═╗╔═╗╔╦╗╦ ╦╔═╗╦═╗╔╦╗╔═╗ ╦╔═╗╔═╗╔╦╗╦ ╦
+║  ║╣ ╠═╣ ║ ╠═╣║╣ ╠╦╝║║║╠═╣ ║║╣ ╚═╗ ║ ╚╦╝
+╩═╝╚═╝╩ ╩ ╩ ╩ ╩╚═╝╩╚═╩ ╩╩ ╩╚╝╚═╝╚═╝ ╩  ╩
+```
 <a href="https://github.com/leathermajesty">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=00FF9F&center=false&vCenter=true&width=520&height=30&lines=Cybersecurity+learner;Breaking+things+to+understand+them;Hack.+Learn.+Repeat." alt="Cybersecurity learner | Breaking things to understand them | Hack. Learn. Repeat." />
 </a>
 <!-- EDIT: change the three lines in the URL after &lines= (use + for spaces, ; between lines) -->
 
-[TryHackMe](https://tryhackme.com/p/leathermajesty) · [GitHub](https://github.com/leathermajesty) <!-- · [LinkedIn](https://www.linkedin.com/in/YOUR-HANDLE) -->
+<p>
+  <a href="https://github.com/leathermajesty"><img src="https://img.shields.io/badge/GitHub-leathermajesty-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub: leathermajesty" /></a>
+  <a href="https://tryhackme.com/p/leathermajesty"><img src="https://img.shields.io/badge/TryHackMe-leathermajesty-212C42?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe: leathermajesty" /></a>
+  <!-- <a href="https://www.linkedin.com/in/YOUR-HANDLE"><img src="https://img.shields.io/badge/LinkedIn-YOUR--HANDLE-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a> -->
+</p>
 
 ---
 
