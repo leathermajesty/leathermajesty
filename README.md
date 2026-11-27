@@ -1,8 +1,11 @@
 # Hi, I'm Atharv 👋
 
-Cybersecurity learner. I break things to understand how they work. <!-- EDIT -->
+<a href="https://github.com/leathermajesty">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=00FF9F&center=false&vCenter=true&width=520&height=30&lines=Cybersecurity+learner;Breaking+things+to+understand+them;Hack.+Learn.+Repeat." alt="Cybersecurity learner | Breaking things to understand them | Hack. Learn. Repeat." />
+</a>
+<!-- EDIT: change the three lines in the URL after &lines= (use + for spaces, ; between lines) -->
 
-[TryHackMe](https://tryhackme.com/p/leathermajesty2) · [GitHub](https://github.com/leathermajesty) <!-- · [LinkedIn](https://www.linkedin.com/in/YOUR-HANDLE) -->
+[TryHackMe](https://tryhackme.com/p/leathermajesty) · [GitHub](https://github.com/leathermajesty) <!-- · [LinkedIn](https://www.linkedin.com/in/YOUR-HANDLE) -->
 
 ---
 
@@ -36,4 +39,19 @@ Cybersecurity learner. I break things to understand how they work. <!-- EDIT -->
   <img src="https://cdn.simpleicons.org/docker" height="40" alt="Docker" title="Docker" />
 </p>
 
+<!-- EDIT: keep only what you actually use.
+     To add a logo, copy a line and change the slug: https://cdn.simpleicons.org/<slug>
+     Browse slugs at https://simpleicons.org -->
 
+## Projects
+
+| Project | What it is |
+| --- | --- |
+| [project-one](https://github.com/leathermajesty) | One line about it |
+| [project-two](https://github.com/leathermajesty) | One line about it |
+
+<!-- EDIT: real repos, or delete this section -->
+
+---
+
+<sub>Only test systems you own or have permission to test.</sub>
